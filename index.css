@@ -1,0 +1,84 @@
+body {
+    width: auto;
+    height: 678px;
+    background-color: #1C1C1C;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    
+}
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    width: 550px;
+    height: 480px;
+    background-color: #1F2937;
+    padding-top: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 3px solid white;
+    border-radius: 30px;
+    
+}
+h1{
+    color: white;
+    margin-left: 10px;
+}
+p{
+    color: #D5D4D8;
+    margin-left: 10px;
+}
+.password {
+    color: #10B981;
+    display: block;
+}
+button {
+    width: 250px;
+    height: 42px;
+    background-color: #10B981;
+    color: white;
+    border-radius: 6px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+}
+#pass1, #pass2 {
+    width: 250px;
+    height: 39px;
+    border-radius: 6px;
+    background-color: #273549;
+    align-items: center;
+    justify-content: center;
+    display:flex;
+}
+.passtainer{
+    display: flex;
+    text-align: center;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.optionals{
+    margin-top: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between
+}
+.checkblock{
+    margin-left: 25px;
+}
+.numblock {
+    margin-right: 25px;
+}
+#pass1:hover, #pass2:hover {
+    color:white;
+    cursor:copy;
+}
+.copytainer{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 40;
+    color: white;
+    
+
+}

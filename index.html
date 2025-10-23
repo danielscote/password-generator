@@ -1,0 +1,37 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Generate a <span class="password">random password</h1></span>
+        <p>Never use an insecure password again.</p>
+        <button onclick="displayPasswords()">Generate Passwords</button>
+        <div class="optionals">
+            <div class="checkblock">
+                <input type="checkbox" id="check" name="check">
+                <label for="check">Allow Symbols</label>
+            </div>
+            <div class="numblock">
+                <input type="number" min="3" max="20" name="passlength" id="passlength">
+                <label for="passlength">Password Length</label>
+            </div>
+        </div>
+        <div class="center">
+            <div class="passtainer">
+                <div id="pass1"></div>
+                <div id="pass2"></div>
+            </div>
+            <div class="copytainer">
+                <h3 class="left" id="leftcopy">Password Copied!</h3>
+                <h3 class="right" id="rightcopy">Password Copied!</h3>
+
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
